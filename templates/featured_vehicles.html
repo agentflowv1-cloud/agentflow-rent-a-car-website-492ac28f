@@ -1,0 +1,14 @@
+<html>
+  <body>
+    <h1>Featured Vehicles</h1>
+    <ul>
+      {% for vehicle in featured_vehicles %}
+        <li>
+          <img src="{{ vehicle[1] }}" alt="{{ vehicle[0] }}">
+          <p>{{ vehicle[2] }}</p>
+          <p>Price: ${{ vehicle[3] }}</p>
+        </li>
+      {% endfor %}
+    </ul>
+  </body>
+</html>
